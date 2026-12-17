@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 426 200" width="100%" height="100%">
+  <defs>
+    <style>
+
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+        .logo-text {
+          font-family: 'Montserrat', sans-serif;
+          font-weight: 700;
+          font-size: 100px;
+          dominant-baseline: middle;
+          text-anchor: middle;
+        }
+        .bounce-char {
+          animation: custom-bounce 1.2s infinite ease-in-out;
+        }
+        @keyframes custom-bounce {
+          
+        0%, 100% {
+          transform: translateY(0) scaleY(1) scaleX(1);
+        }
+        10% {
+          transform: translateY(4.8px) scaleY(0.82) scaleX(1.12);
+        }
+        50% {
+          transform: translateY(-40px) scaleY(1.06) scaleX(0.94);
+        }
+        55% {
+          transform: translateY(-40px) scaleY(1) scaleX(1);
+        }
+      
+        }
+        
+      
+    </style>
+  </defs>
+  <g transform="translate(0, 0)">
+    <text
+      class="logo-text "
+      x="84"
+      y="105"
+      fill="#000000"
+      style="transform-origin: 84px 105px;"
+      data-index="0"
+    >T</text>
+    <text
+      class="logo-text "
+      x="128"
+      y="105"
+      fill="#000000"
+      style="transform-origin: 128px 105px;"
+      data-index="1"
+    >i</text>
+    <text
+      class="logo-text "
+      x="167"
+      y="105"
+      fill="#000000"
+      style="transform-origin: 167px 105px;"
+      data-index="2"
+    >c</text>
+    <text
+      class="logo-text bounce-char"
+      x="228"
+      y="105"
+      fill="#1bc95c"
+      style="transform-origin: 228px 105px;"
+      data-index="3"
+    >o</text>
+    <text
+      class="logo-text "
+      x="292.5"
+      y="105"
+      fill="#000000"
+      style="transform-origin: 292.5px 105px;"
+      data-index="4"
+    >d</text>
+    <text
+      class="logo-text "
+      x="350.5"
+      y="105"
+      fill="#000000"
+      style="transform-origin: 350.5px 105px;"
+      data-index="5"
+    >s</text>
+  </g>
+</svg>
